@@ -1,6 +1,6 @@
-# MEP Tools LT for Revit 2024 – 2027
+# MEP Tools LT for Revit 2022 – 2027
 
-Free MEP productivity tools for Autodesk Revit 2024, 2025, 2026 and 2027.
+Free MEP productivity tools for Autodesk Revit 2022, 2023, 2024, 2025, 2026 and 2027.
 
 ## Download
 Go to **[Releases](../../releases/latest)** and download `MEPToolsLT_Setup_x.x.x.exe`.
